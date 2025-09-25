@@ -1,4 +1,3 @@
-//G21252783
 
 #include <iostream>
 #include <fstream>
@@ -224,4 +223,5 @@ int main() {
     cout << "Solved Sudoku puzzle:" << endl;
     printSudoku(sudoku);
     return 0;
+
 }
